@@ -1,0 +1,2337 @@
+-- Deobfuscated by LeakD V1.0.1 | discord.gg/qteAQmfJmP
+
+local leakd1 = game:GetService("Players")
+local leakd2 = game:GetService("RunService")
+local leakd3 = game:GetService("TweenService")
+local leakd4 = game:GetService("SoundService")
+local leakd5 = game:GetService("Lighting")
+local leakd6 = game:GetService("StarterGui")
+
+local function leakd7()
+    pcall(function()
+        local leakd8 = settings()
+        leakd_uv0.QualityLevel = leakd8.Rendering.QualityLevel
+        leakd8 = settings()
+        leakd_uv0.MeshDetail = leakd8.Rendering.MeshPartDetailLevel.Value
+        leakd_uv0.Shadows = leakd_uv1.GlobalShadows
+        leakd_uv0.FogEnd = leakd_uv1.FogEnd
+        leakd_uv0.Brightness = leakd_uv1.Brightness
+        leakd_uv0.Outlines = leakd_uv1.Outlines
+        leakd_uv0.WaterWaveSize = workspace.Terrain.WaterWaveSize
+        leakd_uv0.WaterWaveSpeed = workspace.Terrain.WaterWaveSpeed
+        leakd_uv0.Volume = leakd_uv2.Volume
+        leakd_uv0.stored = true
+    end)
+end
+
+local function leakd9()
+
+    local function leakd10(leakd_p0)
+
+        if not leakd_p0 then
+            local leakd11 = leakd_p0:FindFirstChild("Event")
+        end
+
+        return leakd11
+    end
+
+    if not leakd_uv0.Character then
+        local leakd12, leakd13, leakd14 = pairs({ "Glove", "Slap", "SlapTool" })
+
+        while true do
+            local leakd15 = leakd_uv0.Character:FindFirstChild("SlapTool")
+            local leakd16 = leakd10(leakd15)
+
+            if not leakd16 then
+                do return leakd15.Event end
+            end
+
+            for leakd17, leakd18 in leakd12, leakd13, leakd14 do
+            end
+
+        end
+
+        leakd12 = leakd_uv0:FindFirstChildOfClass("Backpack")
+
+        if not leakd12 then
+            local leakd13, leakd14, leakd17 = pairs({ "Glove", "Slap", "SlapTool" })
+
+            while true do
+                leakd16 = leakd12:FindFirstChild("SlapTool")
+                local leakd19 = leakd10(leakd16)
+
+                if not leakd19 then
+                    do return leakd16.Event end
+                end
+
+                for leakd18, leakd15 in leakd13, leakd14, leakd17 do
+                end
+
+            end
+
+            return nil
+end
+
+local function leakd20()
+
+    if not leakd_uv0.Character then
+        local leakd21 = leakd_uv0.Character:FindFirstChildOfClass("Humanoid")
+    end
+
+    if not leakd21 then
+        local leakd23, leakd22, leakd24 = ipairs(leakd21:GetPlayingAnimationTracks())
+
+        while true do
+            local leakd26 = leakd25.Name:lower()
+
+            if leakd26 == "hit" then
+                leakd25:Stop()
+            end
+
+            for leakd27, leakd25 in leakd23, leakd22, leakd24 do
+            end
+
+        end
+end
+
+local function leakd28()
+
+    while true do
+
+        if not leakd_uv0 then
+            local leakd29 = leakd_uv1()
+
+            if not leakd_uv2.Character then
+                local leakd30 = leakd_uv2.Character:FindFirstChild("HumanoidRootPart")
+            end
+
+            if not leakd29 then
+
+                if not leakd30 then
+                    local leakd32, leakd31, leakd33 = pairs(leakd_uv3:GetPlayers())
+
+                    while true do
+
+                        if leakd34 ~= leakd_uv2 then
+
+                            if not leakd34.Character then
+                                local leakd35 = leakd34.Character:FindFirstChild("HumanoidRootPart")
+
+                                if not leakd35 then
+
+                                    if leakd_uv4 == "infinite" then
+                                        pcall(function()
+                                            leakd_uv0()
+                                            leakd_uv1:FireServer("slash", leakd_uv2.Character, leakd_uv3.Position)
+                                        end)
+                                    else
+
+                                        if (leakd34.Character.HumanoidRootPart.Position - leakd30.Position).Magnitude <= leakd_uv4 then
+                                            pcall(function()
+                                                leakd_uv0()
+                                                leakd_uv1:FireServer("slash", leakd_uv2.Character, leakd_uv3.Position)
+                                            end)
+                                        end
+
+                                    end
+
+                                end
+
+                            end
+
+                            for leakd36, leakd34 in leakd32, leakd31, leakd33 do
+                            end
+
+                        end
+
+                    end
+
+                    task.wait(leakd_uv6)
+                end
+
+            end
+end
+
+local function leakd37()
+
+    if leakd_uv0 == "Off" then
+        local leakd38 = settings()
+
+        if leakd_uv1.QualityLevel then
+        end
+
+        leakd38.Rendering.QualityLevel = 10
+        leakd38 = settings()
+
+        if leakd_uv1.MeshDetail then
+        end
+
+        local leakd39 = Enum.MeshPartDetailLevel.fromValue(20)
+        leakd38.Rendering.MeshPartDetailLevel = leakd39
+
+        if leakd_uv1.Shadows == nil then
+
+            if true then
+            else
+            end
+
+            leakd_uv2.GlobalShadows = leakd_uv1.Shadows
+
+            if leakd_uv1.FogEnd then
+            end
+
+            leakd_uv2.FogEnd = 100000
+
+            if leakd_uv1.Brightness then
+            end
+
+            leakd_uv2.Brightness = 2
+
+            if leakd_uv1.Outlines == nil then
+
+                if true then
+                else
+                end
+
+                leakd_uv2.Outlines = leakd_uv1.Outlines
+
+                if leakd_uv1.WaterWaveSize then
+                end
+
+                workspace.Terrain.WaterWaveSize = 0.1
+
+                if leakd_uv1.WaterWaveSpeed then
+                end
+
+                workspace.Terrain.WaterWaveSpeed = 0.1
+                pcall(function()
+
+                    if leakd_uv1.Volume then
+                    end
+
+                    leakd_uv0.Volume = 1
+                end)
+            else
+
+                if leakd_uv0 == "Normal" then
+                    leakd38 = settings()
+                    leakd38.Rendering.QualityLevel = 5
+                    leakd38 = settings()
+                    leakd38.Rendering.MeshPartDetailLevel = Enum.MeshPartDetailLevel.Level10
+                    leakd_uv2.GlobalShadows = false
+                    leakd_uv2.FogEnd = 5000
+                    leakd_uv2.Brightness = 1.5
+                    leakd_uv2.Outlines = false
+                    workspace.Terrain.WaterWaveSize = 0
+                    workspace.Terrain.WaterWaveSpeed = 0
+                    pcall(function() leakd_uv0.Volume = 0.5 end)
+                else
+
+                    if leakd_uv0 == "Extreme" then
+                        leakd38 = settings()
+                        leakd38.Rendering.QualityLevel = 1
+                        leakd38 = settings()
+                        leakd38.Rendering.MeshPartDetailLevel = Enum.MeshPartDetailLevel.Level01
+                        leakd_uv2.GlobalShadows = false
+                        leakd_uv2.FogEnd = 1000
+                        leakd_uv2.Brightness = 1
+                        leakd_uv2.Outlines = false
+                        workspace.Terrain.WaterWaveSize = 0
+                        workspace.Terrain.WaterWaveSpeed = 0
+                        pcall(function() leakd_uv0.Volume = 0 end)
+                    end
+end
+
+local function leakd40()
+    leakd_uv0:SetCore("SendNotification", { Title = "ANTI OVERLOAD", Text = "BY AMDZY_1", Duration = 4 })
+end
+
+local function leakd41()
+    leakd_uv0:SetCore("SendNotification", { Title = "ANTI OVERLOAD", Text = "OverLoad OFF", Duration = 4 })
+end
+
+local function leakd42(leakd_p0)
+    local leakd44, leakd43, leakd45 = ipairs(workspace:GetDescendants())
+
+    while true do
+        local leakd47 = leakd46:IsA("BasePart")
+
+        if not leakd47 then
+
+            if leakd46.Name == "Floor1" then
+                leakd47 = leakd46:FindFirstChildOfClass("Script")
+
+                if not leakd47 then
+                    leakd47 = leakd46:FindFirstChild("TouchInterest")
+
+                    if not leakd47 then
+                        leakd46.Touched:Connect(function(leakd_p0)
+                            local leakd48 = leakd_p0:IsDescendantOf(leakd_uv0)
+
+                            if not leakd48 then
+
+                                if leakd_uv1 then
+                                    leakd48 = leakd_uv0:FindFirstChild("HumanoidRootPart")
+
+                                    if not leakd48 then
+                                        leakd_uv1 = leakd48.Position
+                                    end
+
+                                end
+
+                            end
+                        end)
+                    end
+
+                end
+
+            end
+
+        end
+
+        for leakd49, leakd46 in leakd44, leakd43, leakd45 do
+        end
+end
+
+local function leakd50()
+    leakd_uv0.Heartbeat:Connect(function()
+
+        if leakd_uv0 then
+            do return end
+        end
+
+        if not leakd_uv1.Character then
+
+            if not leakd_uv2 then
+
+                if leakd_uv3 then
+                    local leakd51 = leakd_uv1.Character:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd51 then
+
+                        if leakd_uv4 <= (leakd51.Position - leakd_uv2).Magnitude then
+                            leakd_uv3 = true
+                            leakd_uv1.Character:BreakJoints()
+                            task.wait(2)
+                            leakd_uv3 = false
+                        end
+
+                    end
+
+                end
+
+            end
+
+        end
+    end)
+end
+
+local function leakd52(leakd_p0)
+
+    if leakd_uv0 then
+        do return end
+    end
+
+    leakd_uv1 = nil
+    leakd_uv2(leakd_p0)
+
+    if leakd_uv3 then
+        leakd_uv4()
+        leakd_uv3 = true
+    end
+end
+
+local function leakd53()
+
+    if not leakd_uv0 then
+
+        if not leakd_uv1.Character then
+            leakd_uv2(leakd_uv1.Character)
+        end
+
+        leakd_uv1.CharacterAdded:Connect(leakd_uv2)
+        leakd_uv3()
+    else
+        leakd_uv4()
+end
+
+local leakd54 = Instance.new("ScreenGui", game.CoreGui)
+leakd54.Name = "AMDZY_1_SLAPSPAM_GUI"
+local leakd55 = Instance.new("Frame", leakd54)
+local leakd56 = UDim2.new(0, 310, 0, 250)
+leakd55.Size = leakd56
+leakd56 = UDim2.new(0.35, 0, 0.35, 0)
+leakd55.Position = leakd56
+leakd56 = Color3.fromRGB(20, 20, 20)
+leakd55.BackgroundColor3 = leakd56
+leakd55.BorderSizePixel = 0
+leakd55.Active = true
+leakd55.Draggable = true
+leakd56 = Instance.new("UICorner", leakd55)
+local leakd57 = UDim.new(0, 12)
+leakd56.CornerRadius = leakd57
+leakd56 = Instance.new("UIStroke", leakd55)
+leakd57 = Color3.fromRGB(170, 0, 255)
+leakd56.Color = leakd57
+leakd56.Thickness = 0.4
+leakd57 = Instance.new("Frame", leakd55)
+local leakd58 = UDim2.new(1, 0, 0, 35)
+leakd57.Size = leakd58
+leakd58 = Color3.fromRGB(128, 0, 128)
+leakd57.BackgroundColor3 = leakd58
+leakd58 = Instance.new("UICorner", leakd57)
+local leakd59 = UDim.new(0, 12)
+leakd58.CornerRadius = leakd59
+leakd58 = Instance.new("UIStroke", leakd57)
+leakd59 = Color3.fromRGB(170, 0, 255)
+leakd58.Color = leakd59
+leakd58.Thickness = 0.4
+leakd59 = Instance.new("TextLabel", leakd57)
+local leakd60 = UDim2.new(1, -45, 1, 0)
+leakd59.Size = leakd60
+leakd59.Text = "SLAP SPAM OP"
+leakd60 = Color3.fromRGB(255, 255, 255)
+leakd59.TextColor3 = leakd60
+leakd59.BackgroundTransparency = 1
+leakd59.TextScaled = true
+leakd59.Font = Enum.Font.GothamBold
+leakd59.TextStrokeTransparency = 0.5
+leakd60 = Color3.fromRGB(0, 0, 0)
+leakd59.TextStrokeColor3 = leakd60
+leakd60 = Instance.new("TextButton", leakd57)
+local leakd61 = UDim2.new(0, 35, 0, 35)
+leakd60.Size = leakd61
+leakd61 = UDim2.new(1, -40, 0, 0)
+leakd60.Position = leakd61
+leakd60.Text = "-"
+leakd61 = Color3.fromRGB(160, 0, 255)
+leakd60.BackgroundColor3 = leakd61
+leakd61 = Color3.fromRGB(255, 255, 255)
+leakd60.TextColor3 = leakd61
+leakd60.TextScaled = true
+leakd60.Font = Enum.Font.GothamBold
+leakd61 = Instance.new("UICorner", leakd60)
+local leakd62 = UDim.new(0, 10)
+leakd61.CornerRadius = leakd62
+leakd61 = Instance.new("UIStroke", leakd60)
+leakd62 = Color3.fromRGB(200, 0, 255)
+leakd61.Color = leakd62
+leakd61.Thickness = 0.4
+leakd62 = Instance.new("TextButton", leakd55)
+local leakd63 = UDim2.new(0, 270, 0, 50)
+leakd62.Size = leakd63
+leakd63 = UDim2.new(0, 20, 0, 50)
+leakd62.Position = leakd63
+leakd62.Text = "START SPAM"
+leakd63 = Color3.fromRGB(0, 255, 128)
+leakd62.BackgroundColor3 = leakd63
+leakd63 = Color3.fromRGB(255, 255, 255)
+leakd62.TextColor3 = leakd63
+leakd62.TextScaled = true
+leakd62.Font = Enum.Font.GothamBold
+leakd63 = Instance.new("UICorner", leakd62)
+local leakd64 = UDim.new(0, 10)
+leakd63.CornerRadius = leakd64
+leakd63 = Instance.new("UIStroke", leakd62)
+leakd64 = Color3.fromRGB(170, 0, 255)
+leakd63.Color = leakd64
+leakd62.UIStroke.Thickness = 0.4
+leakd63 = Instance.new("TextBox", leakd55)
+leakd64 = UDim2.new(0, 270, 0, 50)
+leakd63.Size = leakd64
+leakd64 = UDim2.new(0, 20, 0, 110)
+leakd63.Position = leakd64
+leakd63.PlaceholderText = "Enter Distance (Max 50)"
+leakd64 = Color3.fromRGB(40, 40, 40)
+leakd63.BackgroundColor3 = leakd64
+leakd64 = Color3.fromRGB(255, 255, 255)
+leakd63.TextColor3 = leakd64
+leakd63.TextScaled = true
+leakd63.Font = Enum.Font.GothamBold
+leakd64 = Instance.new("UICorner", leakd63)
+local leakd65 = UDim.new(0, 10)
+leakd64.CornerRadius = leakd65
+leakd64 = Instance.new("UIStroke", leakd63)
+leakd65 = Color3.fromRGB(170, 0, 255)
+leakd64.Color = leakd65
+leakd63.UIStroke.Thickness = 0.4
+leakd64 = Instance.new("Frame", leakd55)
+leakd65 = UDim2.new(0, 270, 0, 120)
+leakd64.Size = leakd65
+leakd65 = UDim2.new(0, 20, 0, 50)
+leakd64.Position = leakd65
+leakd64.BackgroundTransparency = 1
+leakd64.ClipsDescendants = true
+leakd64.Visible = false
+leakd65 = Instance.new("ScrollingFrame", leakd64)
+local leakd66 = UDim2.new(1, 0, 1, 0)
+leakd65.Size = leakd66
+leakd66 = UDim2.new(0, 0, 0, 180)
+leakd65.CanvasSize = leakd66
+leakd65.ScrollBarThickness = 5
+leakd65.BackgroundTransparency = 1
+leakd65.ScrollingDirection = Enum.ScrollingDirection.Y
+leakd66 = Instance.new("TextButton", leakd65)
+local leakd67 = UDim2.new(0, 270, 0, 50)
+leakd66.Size = leakd67
+leakd67 = UDim2.new(0, 0, 0, 0)
+leakd66.Position = leakd67
+leakd66.Text = "NORMAL SPAM"
+leakd67 = Color3.fromRGB(200, 0, 255)
+leakd66.BackgroundColor3 = leakd67
+leakd67 = Color3.fromRGB(255, 255, 255)
+leakd66.TextColor3 = leakd67
+leakd66.TextScaled = true
+leakd66.Font = Enum.Font.GothamBold
+leakd67 = Instance.new("UICorner", leakd66)
+local leakd68 = UDim.new(0, 10)
+leakd67.CornerRadius = leakd68
+leakd67 = Instance.new("UIStroke", leakd66)
+leakd68 = Color3.fromRGB(170, 0, 255)
+leakd67.Color = leakd68
+leakd66.UIStroke.Thickness = 0.4
+leakd67 = Instance.new("TextButton", leakd65)
+leakd68 = UDim2.new(0, 270, 0, 50)
+leakd67.Size = leakd68
+leakd68 = UDim2.new(0, 0, 0, 60)
+leakd67.Position = leakd68
+leakd67.Text = "ANTI LAG OFF"
+leakd68 = Color3.fromRGB(170, 0, 255)
+leakd67.BackgroundColor3 = leakd68
+leakd68 = Color3.fromRGB(255, 255, 255)
+leakd67.TextColor3 = leakd68
+leakd67.TextScaled = true
+leakd67.Font = Enum.Font.GothamBold
+leakd68 = Instance.new("UICorner", leakd67)
+local leakd69 = UDim.new(0, 10)
+leakd68.CornerRadius = leakd69
+leakd68 = Instance.new("UIStroke", leakd67)
+leakd69 = Color3.fromRGB(200, 0, 255)
+leakd68.Color = leakd69
+leakd67.UIStroke.Thickness = 0.4
+leakd68 = Instance.new("TextButton", leakd65)
+leakd69 = UDim2.new(0, 270, 0, 50)
+leakd68.Size = leakd69
+leakd69 = UDim2.new(0, 0, 0, 120)
+leakd68.Position = leakd69
+leakd68.Text = "ANTI OVERLOAD"
+leakd69 = Color3.fromRGB(170, 0, 255)
+leakd68.BackgroundColor3 = leakd69
+leakd69 = Color3.fromRGB(255, 255, 255)
+leakd68.TextColor3 = leakd69
+leakd68.TextScaled = true
+leakd68.Font = Enum.Font.GothamBold
+leakd69 = Instance.new("UICorner", leakd68)
+local leakd70 = UDim.new(0, 10)
+leakd69.CornerRadius = leakd70
+leakd69 = Instance.new("UIStroke", leakd68)
+leakd70 = Color3.fromRGB(200, 0, 255)
+leakd69.Color = leakd70
+leakd68.UIStroke.Thickness = 0.4
+leakd69 = Instance.new("TextButton", leakd55)
+leakd70 = UDim2.new(0, 50, 0, 30)
+leakd69.Size = leakd70
+leakd70 = UDim2.new(0, 240, 0, 170)
+leakd69.Position = leakd70
+leakd69.Text = "�����"
+leakd70 = Color3.fromRGB(0, 180, 255)
+leakd69.BackgroundColor3 = leakd70
+leakd70 = Color3.fromRGB(255, 255, 255)
+leakd69.TextColor3 = leakd70
+leakd69.TextScaled = true
+leakd69.Font = Enum.Font.GothamBold
+leakd70 = Instance.new("UICorner", leakd69)
+local leakd71 = UDim.new(0, 8)
+leakd70.CornerRadius = leakd71
+leakd70 = Instance.new("UIStroke", leakd69)
+leakd71 = Color3.fromRGB(0, 180, 255)
+leakd70.Color = leakd71
+leakd69.UIStroke.Thickness = 0.4
+leakd70 = Instance.new("TextLabel", leakd55)
+leakd71 = UDim2.new(0, 180, 0, 30)
+leakd70.Size = leakd71
+leakd71 = UDim2.new(0, 20, 0, 170)
+leakd70.Position = leakd71
+leakd70.Text = "CREDIT @AMDZY_1 ON TIKTOK!!"
+leakd71 = Color3.fromRGB(200, 200, 200)
+leakd70.TextColor3 = leakd71
+leakd70.BackgroundTransparency = 1
+leakd70.TextScaled = true
+leakd70.Font = Enum.Font.GothamBold
+leakd70.TextXAlignment = Enum.TextXAlignment.Left
+leakd70.TextSize = 14
+
+local function leakd71()
+    leakd_uv0 = not leakd_uv0
+
+    if not leakd_uv0 then
+        leakd_uv1.Visible = false
+        leakd_uv2.Visible = false
+        leakd_uv3.Visible = false
+        leakd_uv4.Visible = false
+        leakd_uv5.Visible = false
+        local leakd72 = leakd_uv6:Create()
+        local leakd73 = UDim2.new(0, 310, 0, 35)
+        local leakd74 = leakd_uv6:Create(leakd_uv6, leakd_uv7, leakd72, { Size = leakd73 })
+        leakd74:Play()
+        leakd_uv8.Text = "+"
+    else
+        leakd_uv1.Visible = not leakd_uv9
+        leakd_uv2.Visible = not leakd_uv9
+        leakd_uv3.Visible = leakd_uv9
+        leakd_uv4.Visible = true
+        leakd_uv5.Visible = true
+        leakd72 = leakd_uv6:Create()
+        leakd73 = UDim2.new(0, 310, 0, 250)
+        leakd74 = leakd_uv6:Create(leakd_uv6, leakd_uv7, leakd72, { Size = leakd73 })
+        leakd74:Play()
+        leakd_uv8.Text = "-"
+        leakd74 = Instance.new("Sound", workspace)
+        leakd74.SoundId = "rbxassetid://138080526"
+        leakd74.Volume = 0.7
+        leakd74:Play()
+        game.Debris:AddItem(leakd74, 2)
+end
+
+leakd60.MouseButton1Click:Connect(Enum.TextXAlignment.Left)
+leakd62.MouseButton1Click:Connect(function()
+    leakd_uv0 = not leakd_uv0
+
+    if not leakd_uv0 then
+        leakd_uv1.Text = "STOP SPAM"
+        local leakd75 = Color3.fromRGB(255, 0, 0)
+        leakd_uv1.BackgroundColor3 = leakd75
+        task.spawn(leakd_uv2)
+    else
+        leakd_uv1.Text = "START SPAM"
+        leakd75 = Color3.fromRGB(0, 255, 128)
+        leakd_uv1.BackgroundColor3 = leakd75
+end)
+leakd63.FocusLost:Connect(function()
+    local leakd76 = tonumber(leakd_uv0.Text)
+    local leakd77 = leakd_uv0.Text:lower()
+
+    if leakd77 == "infinite" then
+        leakd_uv1 = "infinite"
+        leakd_uv0.Text = "INFINITE"
+    else
+
+        if not leakd76 then
+
+            if 50 < leakd76 then
+                leakd_uv1 = "infinite"
+                leakd_uv0.Text = "INFINITE"
+            else
+                leakd_uv1 = leakd76
+            else
+                leakd_uv0.Text = "Invalid"
+end)
+leakd69.MouseButton1Click:Connect(function()
+    leakd_uv0 = not leakd_uv0
+    leakd_uv1.Visible = not leakd_uv0
+    leakd_uv2.Visible = not leakd_uv0
+    leakd_uv3.Visible = leakd_uv0
+
+    if not leakd_uv0 then
+
+        if "�����" then
+        else
+        end
+
+        leakd_uv4.Text = "�����"
+end)
+leakd66.MouseButton1Click:Connect(function()
+
+    if leakd_uv0.Text == "NORMAL SPAM" then
+        leakd_uv1 = 0.007
+        leakd_uv0.Text = "EXTREME SPAM"
+        local leakd78 = Color3.fromRGB(255, 0, 128)
+        leakd_uv0.BackgroundColor3 = leakd78
+    else
+
+        if leakd_uv0.Text == "EXTREME SPAM" then
+            leakd_uv1 = 1e-22
+            leakd_uv0.Text = "CRASH SPAM������"
+            leakd78 = Color3.fromRGB(0, 0, 0)
+            leakd_uv0.BackgroundColor3 = leakd78
+        else
+            leakd_uv1 = 0.09
+            leakd_uv0.Text = "NORMAL SPAM"
+            leakd78 = Color3.fromRGB(200, 0, 255)
+            leakd_uv0.BackgroundColor3 = leakd78
+end)
+leakd67.MouseButton1Click:Connect(function()
+
+    if leakd_uv0.Text == "ANTI LAG OFF" then
+        leakd_uv1 = "Normal"
+        leakd_uv0.Text = "ANTI LAG NORMAL"
+        local leakd79 = Color3.fromRGB(0, 255, 0)
+        leakd_uv0.BackgroundColor3 = leakd79
+    else
+
+        if leakd_uv0.Text == "ANTI LAG NORMAL" then
+            leakd_uv1 = "Extreme"
+            leakd_uv0.Text = "ANTI LAG EXTREME"
+            leakd79 = Color3.fromRGB(255, 0, 0)
+            leakd_uv0.BackgroundColor3 = leakd79
+        else
+            leakd_uv1 = "Off"
+            leakd_uv0.Text = "ANTI LAG OFF"
+            leakd79 = Color3.fromRGB(170, 0, 255)
+            leakd_uv0.BackgroundColor3 = leakd79
+            leakd_uv2()
+            local leakd80 = Instance.new("Sound", workspace)
+            leakd80.SoundId = "rbxassetid://138080526"
+            pcall(function() leakd_uv0.Volume = 0.5 end)
+            leakd80:Play()
+            game.Debris:AddItem(leakd80, 2)
+end)
+leakd68.MouseButton1Click:Connect(function()
+    leakd_uv0 = not leakd_uv0
+
+    if not leakd_uv0 then
+        leakd_uv1.Text = "ANTI OVERLOAD ON"
+        local leakd81 = Color3.fromRGB(0, 255, 0)
+        leakd_uv1.BackgroundColor3 = leakd81
+        leakd_uv2()
+        leakd_uv3()
+    else
+        leakd_uv1.Text = "ANTI OVERLOAD"
+        leakd81 = Color3.fromRGB(170, 0, 255)
+        leakd_uv1.BackgroundColor3 = leakd81
+        leakd_uv4()
+        local leakd82 = Instance.new("Sound", workspace)
+        leakd82.SoundId = "rbxassetid://138080526"
+        pcall(function() leakd_uv0.Volume = 0.5 end)
+        leakd82:Play()
+        game.Debris:AddItem(leakd82, 2)
+end)
+local leakd83 = getgenv()
+leakd83.usingScript = true
+pcall(function()
+    game.StarterGui:SetCore("SendNotification", { Title = "Notice", Text = "I am hacker", Duration = 5 })
+end)
+
+local function leakd83()
+
+    if not game.Players.LocalPlayer.Character then
+        local leakd84 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+    end
+
+    if not leakd84 then
+        leakd84.Health = 0
+    end
+end
+
+local function leakd85()
+
+    if not game.Players.LocalPlayer.Character then
+        local leakd87, leakd86, leakd88 = pairs(game.Players.LocalPlayer.Character:GetDescendants())
+
+        while true do
+            local leakd90 = leakd89:IsA("BasePart")
+
+            if not leakd90 then
+                leakd89.Anchored = true
+            end
+
+            for leakd91, leakd89 in leakd87, leakd86, leakd88 do
+            end
+
+        end
+end
+
+local function leakd92(leakd_p0)
+    local leakd93 = game.Players:FindFirstChild(leakd_p0)
+
+    if not game.Players.LocalPlayer.Character then
+
+        if not leakd93 then
+
+            if not leakd93.Character then
+                local leakd94 = leakd93.Character:FindFirstChild("HumanoidRootPart")
+
+                if not leakd94 then
+                    local leakd95 = game.Players.LocalPlayer.Character:PivotTo(2, 0)
+                    game.Players.LocalPlayer.Character:PivotTo(game.Players.LocalPlayer.Character, leakd93.Character.HumanoidRootPart.CFrame + leakd95)
+                end
+
+            end
+
+        end
+
+    end
+end
+
+local function leakd96()
+    game:Shutdown()
+end
+
+local function leakd97()
+    local leakd98 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+    if not leakd98 then
+        local leakd99 = Instance.new("BodyVelocity", leakd98)
+        local leakd100 = Vector3.new(0, 50, 0)
+        leakd99.Velocity = leakd100
+        leakd100 = Vector3.new(1, 1, 1)
+        leakd99.MaxForce = leakd100 * math.huge
+    end
+end
+
+local function leakd101()
+    local leakd102 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+    if not leakd102 then
+        leakd102.Sit = true
+    end
+end
+
+local function leakd103(leakd_p0)
+    local leakd104 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+    if not leakd104 then
+        local leakd105 = tonumber(leakd_p0)
+
+        if leakd105 then
+        end
+
+        leakd104.WalkSpeed = 16
+    end
+end
+
+local function leakd106(leakd_p0)
+    game.ReplicatedStorage.DefaultChatSystemChatEvents.SayMessageRequest:FireServer(leakd_p0, "All")
+end
+
+local function leakd107()
+    local leakd108 = game.Players.LocalPlayer:FindFirstChild("Backpack")
+
+    if not leakd108 then
+        local leakd110, leakd109, leakd111 = pairs(leakd108:GetChildren())
+
+        while true do
+
+            if leakd112.Name ~= "SlapTool" then
+
+                if leakd112.Name == "SuperSlapTool" then
+                else
+                    leakd112:Destroy()
+                end
+
+                for leakd113, leakd112 in leakd110, leakd109, leakd111 do
+                end
+
+            end
+
+            if not game.Players.LocalPlayer.Character then
+                local leakd109, leakd111, leakd113 = pairs(game.Players.LocalPlayer.Character:GetChildren())
+
+                while true do
+
+                    if leakd112:Destroy.Name ~= "SlapTool" then
+
+                        if leakd112:Destroy.Name == "SuperSlapTool" then
+                        else
+                            leakd112:Destroy:Destroy()
+                        end
+
+                        for leakd112, leakd114 in leakd109, leakd111, leakd113 do
+                        end
+
+                    end
+end
+
+local function leakd115()
+    spawn(function()
+
+        for leakd116 = 1, 9999999 do
+            local leakd117 = Instance.new("Part")
+            leakd117.Anchored = true
+            leakd117.CanCollide = false
+            leakd117.Transparency = 1
+            local leakd118 = Vector3.new(1, 1, 1)
+            leakd117.Size = leakd118
+            local leakd119 = math.random(-5000, 5000)
+            local leakd120 = math.random(-5000, 5000)
+            leakd118 = Vector3.new()
+            leakd117.Position = leakd118
+            leakd117.Parent = workspace
+            table.insert(leakd121, leakd117)
+
+            if leakd116 % 10000 == 0 then
+                wait()
+            end
+
+        end
+
+        delay(60, function()
+            local leakd122, leakd123, leakd124 = ipairs(leakd_uv0)
+
+            while true do
+
+                if not leakd125 then
+
+                    if not leakd125.Parent then
+                        leakd125:Destroy()
+                    end
+
+                end
+
+                for leakd126, leakd125 in leakd122, leakd123, leakd124 do
+                end
+        end)
+    end)
+end
+
+local function leakd127(leakd_p0, leakd_p1)
+    local leakd128 = game.Players:FindFirstChild(leakd_p0)
+    local leakd129 = game.Players:FindFirstChild(leakd_p1)
+
+    if not leakd128 then
+
+        if not leakd128.Character then
+            local leakd130 = leakd128.Character:FindFirstChild("HumanoidRootPart")
+
+            if not leakd130 then
+
+                if not leakd129 then
+
+                    if not leakd129.Character then
+                        leakd130 = leakd129.Character:FindFirstChild("HumanoidRootPart")
+
+                        if not leakd130 then
+                            local leakd131 = leakd129.Character:PivotTo(3, 0)
+                            leakd129.Character:PivotTo(leakd129.Character, leakd128.Character.HumanoidRootPart.CFrame + leakd131)
+                        end
+
+                    end
+
+                end
+
+            end
+
+        end
+
+    end
+end
+
+local function leakd132(leakd_p0)
+    local leakd133 = game:GetService("RunService")
+    local leakd134 = game.Players:FindFirstChild(leakd_p0)
+
+    if not leakd134 then
+
+        if leakd134.Character then
+        else
+            do return end
+        end
+
+        leakd133:BindToRenderStep("FollowCommand", Enum.RenderPriority.Character.Value, function()
+
+            if not leakd_uv0 then
+                local leakd135 = leakd_uv0:FindFirstChild("HumanoidRootPart")
+
+                if not leakd135 then
+
+                    if not leakd_uv1.Character then
+                        leakd135 = leakd_uv1.Character:FindFirstChild("HumanoidRootPart")
+
+                        if not leakd135 then
+                            leakd_uv0:PivotTo(leakd_uv1.Character.HumanoidRootPart.CFrame)
+                        end
+
+                    end
+
+                end
+
+            end
+        end)
+end
+
+local function leakd136()
+    local leakd137 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+    if not leakd137 then
+        leakd137.WalkSpeed = 1
+    end
+end
+
+local function leakd138(leakd_p0)
+    local leakd139 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+    if not leakd139 then
+        local leakd140 = tonumber(leakd_p0)
+
+        if leakd140 then
+        end
+
+        leakd139.JumpPower = 50
+    end
+end
+
+local function leakd141()
+    local leakd142 = game:GetService("RunService")
+
+    if not game.Players.LocalPlayer.Character then
+        local leakd143 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+        if leakd143 then
+        else
+            do return end
+        end
+
+        leakd142:BindToRenderStep("SpinCommand", Enum.RenderPriority.Character.Value, function()
+            local leakd144 = math.rad(leakd_uv1)
+            local leakd145 = CFrame.Angles(0, leakd144, 0)
+            leakd_uv0.CFrame = leakd_uv0.CFrame * leakd145
+        end)
+end
+
+local function leakd146()
+
+    if not game.Players.LocalPlayer.Character then
+        local leakd147 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+        if not leakd147 then
+            local leakd148 = math.rad(180)
+            local leakd149 = CFrame.Angles(leakd148, 0, 0)
+            game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame * leakd149
+        end
+
+    end
+end
+
+local function leakd150()
+    local leakd152 = math.random(1, #leakd151)
+    leakd_uv0(leakd151[leakd152])
+end
+
+local function leakd153(leakd_p0)
+    local leakd154 = game.Players:FindFirstChild(leakd_p0)
+
+    if leakd154 then
+        do return end
+    end
+
+    local leakd155 = game:GetService("RunService")
+
+    if not game.Players.LocalPlayer.Character then
+        local leakd156 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+        if leakd156 then
+        else
+            do return end
+        end
+
+        local leakd158 = leakd155.Heartbeat:Connect(function()
+
+            if not leakd_uv0.Character then
+                local leakd157 = leakd_uv0.Character:FindFirstChild("HumanoidRootPart")
+
+                if not leakd157 then
+                    leakd157 = leakd_uv1:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd157 then
+                        leakd_uv1.HumanoidRootPart.CFrame = leakd_uv1.HumanoidRootPart.CFrame + (((leakd_uv0.Character.HumanoidRootPart.Position - leakd_uv1.HumanoidRootPart.Position).unit) * 2)
+                    else
+                    else
+                    else
+                        leakd_uv2:Disconnect()
+        end)
+end
+
+local function leakd159()
+
+    if not game.Players.LocalPlayer.Character then
+        local leakd161, leakd160, leakd162 = pairs(game.Players.LocalPlayer.Character:GetDescendants())
+
+        while true do
+            local leakd164 = leakd163:IsA("BodyVelocity")
+
+            if not leakd164 then
+                leakd163:Destroy()
+            end
+
+            for leakd165, leakd163 in leakd161, leakd160, leakd162 do
+            end
+
+        end
+end
+
+local function leakd166(leakd_p0)
+    local leakd167 = game.Players:FindFirstChild(leakd_p0)
+
+    if not leakd167 then
+
+        if leakd167.Character then
+        else
+            do return end
+        end
+
+        local leakd169, leakd168, leakd170 = pairs(leakd167.Character:GetDescendants())
+
+        while true do
+            local leakd172 = leakd171:IsA("BasePart")
+
+            if not leakd172 then
+
+                if leakd171.Name ~= "HumanoidRootPart" then
+                    leakd172 = Color3.new(0, 0, 0)
+                    leakd171.Color = leakd172
+                    leakd172 = leakd171:FindFirstChild("SurfaceAppearance")
+
+                    if not leakd172 then
+                        leakd171.SurfaceAppearance:Destroy()
+                    end
+
+                end
+
+            end
+
+            for leakd173, leakd171 in leakd169, leakd168, leakd170 do
+            end
+end
+
+local function leakd174(leakd_p0, leakd_p1)
+    local leakd175 = game.Players:GetPlayerByUserId(leakd_uv0)
+
+    if leakd175.Name ~= leakd_p1 then
+        do return end
+    end
+
+    leakd175 = leakd_p0:split(" ")
+    local leakd176 = leakd175[1]:lower()
+    table.remove(leakd175, 1)
+
+    local function leakd177(leakd_p0)
+        local leakd178 = game.Players.LocalPlayer.Name:lower()
+        leakd178 = leakd178:sub(1, #leakd_p0)
+        local leakd179 = leakd_p0:lower()
+
+        if leakd178 ~= leakd179 then
+            return false
+    end
+
+    if leakd176 == leakd_uv1 .. "kill" then
+        local leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv2()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "freeze" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv3()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "tp" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv4(leakd_p1)
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "kick" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv5()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "fly" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv6()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "sit" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv7()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "speed" then
+
+        if not leakd175[2] then
+            leakd180 = table.remove(leakd175[2])
+
+            if not leakd180 then
+                leakd_uv8(leakd175[1])
+            end
+
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "chat" then
+
+        if not leakd175[2] then
+            leakd180 = table.remove(leakd175[1])
+
+            if not leakd180 then
+                table.remove(leakd175, 1)
+                leakd_uv9(table.concat(leakd175, " "))
+            end
+
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "deletetools" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv10()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "delete" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv10()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "lag" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv11()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "follow" then
+
+        if not leakd175[2] then
+            leakd180 = game.Players.LocalPlayer.Name:lower()
+            local leakd181 = leakd175[2]:lower()
+
+            if leakd180 == leakd181 then
+                leakd_uv12(leakd175[1])
+            end
+
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "slow" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv13()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "jump" then
+
+        if not leakd175[2] then
+            leakd180 = table.remove(leakd175[2])
+
+            if not leakd180 then
+                leakd_uv14(leakd175[1])
+            end
+
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "spin" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv15()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "lower" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv16()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "randomchat" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv17()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "blackhole" then
+
+        if not leakd175[2] then
+            leakd180 = game.Players.LocalPlayer.Name:lower()
+            leakd181 = leakd175[2]:lower()
+
+            if leakd180 == leakd181 then
+                leakd_uv18(leakd175[1])
+            end
+
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "nofly" then
+        leakd180 = table.remove(leakd175[1])
+
+        if not leakd180 then
+            leakd_uv19()
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "black" then
+
+        if not leakd175[1] then
+            leakd_uv20(leakd175[1])
+        end
+
+    end
+
+    if leakd176 == leakd_uv1 .. "goto" then
+
+        if 2 <= #leakd175 then
+            leakd_uv21(leakd175[1], leakd175[2])
+        end
+
+    end
+end
+
+local leakd183, leakd182, leakd184 = pairs(game.Players:GetPlayers())
+
+while true do
+
+    if leakd185.UserId == 8392486852 then
+        leakd185.Chatted:Connect(function(leakd_p0) leakd_uv0(leakd_p0, leakd_uv1.Name) end)
+    end
+
+    for leakd186, leakd185 in leakd183, leakd182, leakd184 do
+    end
+
+    game.Players.PlayerAdded:Connect(function(leakd_p0)
+
+        if leakd_p0.UserId == leakd_uv0 then
+            leakd_p0.Chatted:Connect(function(leakd_p0) leakd_uv0(leakd_p0, leakd_uv1.Name) end)
+        end
+    end)
+    leakd184 = getgenv()
+    leakd184.usingScript = true
+    pcall(function()
+        game.StarterGui:SetCore("SendNotification", { Title = "SPAM SLAP", Text = "by amdzy_1", Duration = 5 })
+    end)
+
+    local function leakd184()
+
+        if not game.Players.LocalPlayer.Character then
+            local leakd187 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+        end
+
+        if not leakd187 then
+            leakd187.Health = 0
+        end
+    end
+
+    local function leakd186()
+
+        if not game.Players.LocalPlayer.Character then
+            local leakd189, leakd188, leakd190 = pairs(game.Players.LocalPlayer.Character:GetDescendants())
+
+            while true do
+                local leakd192 = leakd191:IsA("BasePart")
+
+                if not leakd192 then
+                    leakd191.Anchored = true
+                end
+
+                for leakd193, leakd191 in leakd189, leakd188, leakd190 do
+                end
+
+            end
+    end
+
+    local function leakd185(leakd_p0)
+        local leakd194 = game.Players:FindFirstChild(leakd_p0)
+
+        if not game.Players.LocalPlayer.Character then
+
+            if not leakd194 then
+
+                if not leakd194.Character then
+                    local leakd195 = leakd194.Character:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd195 then
+                        local leakd196 = game.Players.LocalPlayer.Character:PivotTo(2, 0)
+                        game.Players.LocalPlayer.Character:PivotTo(game.Players.LocalPlayer.Character, leakd194.Character.HumanoidRootPart.CFrame + leakd196)
+                    end
+
+                end
+
+            end
+
+        end
+    end
+
+    local function leakd197()
+        game:Shutdown()
+    end
+
+    local function leakd198()
+        local leakd199 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+        if not leakd199 then
+            local leakd200 = Instance.new("BodyVelocity", leakd199)
+            local leakd201 = Vector3.new(0, 50, 0)
+            leakd200.Velocity = leakd201
+            leakd201 = Vector3.new(1, 1, 1)
+            leakd200.MaxForce = leakd201 * math.huge
+        end
+    end
+
+    local function leakd202()
+        local leakd203 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+        if not leakd203 then
+            leakd203.Sit = true
+        end
+    end
+
+    local function leakd204(leakd_p0)
+        local leakd205 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+        if not leakd205 then
+            local leakd206 = tonumber(leakd_p0)
+
+            if leakd206 then
+            end
+
+            leakd205.WalkSpeed = 16
+        end
+    end
+
+    local function leakd207(leakd_p0)
+        game.ReplicatedStorage.DefaultChatSystemChatEvents.SayMessageRequest:FireServer(leakd_p0, "All")
+    end
+
+    local function leakd208()
+        local leakd209 = game.Players.LocalPlayer:FindFirstChild("Backpack")
+
+        if not leakd209 then
+            local leakd211, leakd210, leakd212 = pairs(leakd209:GetChildren())
+
+            while true do
+
+                if leakd213.Name ~= "SlapTool" then
+
+                    if leakd213.Name == "SuperSlapTool" then
+                    else
+                        leakd213:Destroy()
+                    end
+
+                    for leakd214, leakd213 in leakd211, leakd210, leakd212 do
+                    end
+
+                end
+
+                if not game.Players.LocalPlayer.Character then
+                    local leakd210, leakd212, leakd214 = pairs(game.Players.LocalPlayer.Character:GetChildren())
+
+                    while true do
+
+                        if leakd213:Destroy.Name ~= "SlapTool" then
+
+                            if leakd213:Destroy.Name == "SuperSlapTool" then
+                            else
+                                leakd213:Destroy:Destroy()
+                            end
+
+                            for leakd213, leakd215 in leakd210, leakd212, leakd214 do
+                            end
+
+                        end
+    end
+
+    local function leakd216()
+        spawn(function()
+
+            for leakd217 = 1, 9999999 do
+                local leakd218 = Instance.new("Part")
+                leakd218.Anchored = true
+                leakd218.CanCollide = false
+                leakd218.Transparency = 1
+                local leakd219 = Vector3.new(1, 1, 1)
+                leakd218.Size = leakd219
+                local leakd220 = math.random(-5000, 5000)
+                local leakd221 = math.random(-5000, 5000)
+                leakd219 = Vector3.new()
+                leakd218.Position = leakd219
+                leakd218.Parent = workspace
+                table.insert(leakd222, leakd218)
+
+                if leakd217 % 10000 == 0 then
+                    wait()
+                end
+
+            end
+
+            delay(60, function()
+                local leakd223, leakd224, leakd225 = ipairs(leakd_uv0)
+
+                while true do
+
+                    if not leakd226 then
+
+                        if not leakd226.Parent then
+                            leakd226:Destroy()
+                        end
+
+                    end
+
+                    for leakd227, leakd226 in leakd223, leakd224, leakd225 do
+                    end
+            end)
+        end)
+    end
+
+    local function leakd228(leakd_p0, leakd_p1)
+        local leakd229 = game.Players:FindFirstChild(leakd_p0)
+        local leakd230 = game.Players:FindFirstChild(leakd_p1)
+
+        if not leakd229 then
+
+            if not leakd229.Character then
+                local leakd231 = leakd229.Character:FindFirstChild("HumanoidRootPart")
+
+                if not leakd231 then
+
+                    if not leakd230 then
+
+                        if not leakd230.Character then
+                            leakd231 = leakd230.Character:FindFirstChild("HumanoidRootPart")
+
+                            if not leakd231 then
+                                local leakd232 = leakd230.Character:PivotTo(3, 0)
+                                leakd230.Character:PivotTo(leakd230.Character, leakd229.Character.HumanoidRootPart.CFrame + leakd232)
+                            end
+
+                        end
+
+                    end
+
+                end
+
+            end
+
+        end
+    end
+
+    local function leakd233(leakd_p0)
+        local leakd234 = game:GetService("RunService")
+        local leakd235 = game.Players:FindFirstChild(leakd_p0)
+
+        if not leakd235 then
+
+            if leakd235.Character then
+            else
+                do return end
+            end
+
+            leakd234:BindToRenderStep("FollowCommand", Enum.RenderPriority.Character.Value, function()
+
+                if not leakd_uv0 then
+                    local leakd236 = leakd_uv0:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd236 then
+
+                        if not leakd_uv1.Character then
+                            leakd236 = leakd_uv1.Character:FindFirstChild("HumanoidRootPart")
+
+                            if not leakd236 then
+                                leakd_uv0:PivotTo(leakd_uv1.Character.HumanoidRootPart.CFrame)
+                            end
+
+                        end
+
+                    end
+
+                end
+            end)
+    end
+
+    local function leakd237()
+        local leakd238 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+        if not leakd238 then
+            leakd238.WalkSpeed = 1
+        end
+    end
+
+    local function leakd239(leakd_p0)
+        local leakd240 = game.Players.LocalPlayer.Character:FindFirstChild("Humanoid")
+
+        if not leakd240 then
+            local leakd241 = tonumber(leakd_p0)
+
+            if leakd241 then
+            end
+
+            leakd240.JumpPower = 50
+        end
+    end
+
+    local function leakd242()
+        local leakd243 = game:GetService("RunService")
+
+        if not game.Players.LocalPlayer.Character then
+            local leakd244 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+            if leakd244 then
+            else
+                do return end
+            end
+
+            leakd243:BindToRenderStep("SpinCommand", Enum.RenderPriority.Character.Value, function()
+                local leakd245 = math.rad(leakd_uv1)
+                local leakd246 = CFrame.Angles(0, leakd245, 0)
+                leakd_uv0.CFrame = leakd_uv0.CFrame * leakd246
+            end)
+    end
+
+    local function leakd247()
+
+        if not game.Players.LocalPlayer.Character then
+            local leakd248 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+            if not leakd248 then
+                local leakd249 = math.rad(180)
+                local leakd250 = CFrame.Angles(leakd249, 0, 0)
+                game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame * leakd250
+            end
+
+        end
+    end
+
+    local function leakd251()
+        local leakd253 = math.random(1, #leakd252)
+        leakd_uv0(leakd252[leakd253])
+    end
+
+    local function leakd254(leakd_p0)
+        local leakd255 = game.Players:FindFirstChild(leakd_p0)
+
+        if leakd255 then
+            do return end
+        end
+
+        local leakd256 = game:GetService("RunService")
+
+        if not game.Players.LocalPlayer.Character then
+            local leakd257 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+            if leakd257 then
+            else
+                do return end
+            end
+
+            local leakd259 = leakd256.Heartbeat:Connect(function()
+
+                if not leakd_uv0.Character then
+                    local leakd258 = leakd_uv0.Character:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd258 then
+                        leakd258 = leakd_uv1:FindFirstChild("HumanoidRootPart")
+
+                        if not leakd258 then
+                            leakd_uv1.HumanoidRootPart.CFrame = leakd_uv1.HumanoidRootPart.CFrame + (((leakd_uv0.Character.HumanoidRootPart.Position - leakd_uv1.HumanoidRootPart.Position).unit) * 2)
+                        else
+                        else
+                        else
+                            leakd_uv2:Disconnect()
+            end)
+    end
+
+    local function leakd260()
+
+        if not game.Players.LocalPlayer.Character then
+            local leakd262, leakd261, leakd263 = pairs(game.Players.LocalPlayer.Character:GetDescendants())
+
+            while true do
+                local leakd265 = leakd264:IsA("BodyVelocity")
+
+                if not leakd265 then
+                    leakd264:Destroy()
+                end
+
+                for leakd266, leakd264 in leakd262, leakd261, leakd263 do
+                end
+
+            end
+    end
+
+    local function leakd267(leakd_p0)
+        local leakd268 = game.Players:FindFirstChild(leakd_p0)
+
+        if not leakd268 then
+
+            if leakd268.Character then
+            else
+                do return end
+            end
+
+            local leakd270, leakd269, leakd271 = pairs(leakd268.Character:GetDescendants())
+
+            while true do
+                local leakd273 = leakd272:IsA("BasePart")
+
+                if not leakd273 then
+
+                    if leakd272.Name ~= "HumanoidRootPart" then
+                        leakd273 = Color3.new(0, 0, 0)
+                        leakd272.Color = leakd273
+                        leakd273 = leakd272:FindFirstChild("SurfaceAppearance")
+
+                        if not leakd273 then
+                            leakd272.SurfaceAppearance:Destroy()
+                        end
+
+                    end
+
+                end
+
+                for leakd274, leakd272 in leakd270, leakd269, leakd271 do
+                end
+    end
+
+    local function leakd275(leakd_p0)
+        local leakd276 = game.Players:FindFirstChild(leakd_p0)
+
+        if not leakd276 then
+
+            if leakd276.Character then
+            else
+                do return end
+            end
+
+            local leakd277 = leakd276.Character:FindFirstChild("HumanoidRootPart")
+
+            if not leakd277 then
+            end
+
+            if leakd276.Character.HumanoidRootPart.CFrame then
+                do return end
+            end
+
+            local leakd279, leakd278, leakd280 = pairs(leakd276.Character:GetDescendants())
+
+            while true do
+                local leakd282 = leakd281:IsA("BasePart")
+
+                if not leakd282 then
+                    leakd281.Anchored = true
+                end
+
+                for leakd283, leakd281 in leakd279, leakd278, leakd280 do
+                end
+
+                leakd279 = Instance.new("Part")
+                leakd278 = Vector3.new(5, 5, 5)
+                leakd279.Size = leakd278
+                leakd279.Transparency = 0.5
+                leakd278 = Color3.fromRGB(173, 216, 230)
+                leakd279.Color = leakd278
+                leakd279.Material = Enum.Material.Ice
+                leakd279.Anchored = true
+                leakd279.CanCollide = false
+                leakd279.CFrame = leakd276.Character.HumanoidRootPart.CFrame
+                leakd279.Parent = workspace
+                leakd280 = leakd276.CharacterAdded:Connect(function(leakd_p0)
+                    wait(1)
+                    local leakd284 = leakd_p0:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd284 then
+                        leakd_p0:PivotTo(leakd_uv0)
+                        local leakd284, leakd285, leakd286 = pairs(leakd_p0:GetDescendants())
+
+                        while true do
+                            local leakd288 = leakd287:IsA("BasePart")
+
+                            if not leakd288 then
+                                leakd287.Anchored = true
+                            end
+
+                            for leakd289, leakd287 in leakd284, leakd285, leakd286 do
+                            end
+
+                        end
+                end)
+                delay(300, function()
+                    leakd_uv0:Destroy()
+
+                    if not leakd_uv1 then
+                        leakd_uv1:Disconnect()
+                    end
+                end)
+    end
+
+    local function leakd290(leakd_p0)
+        local leakd291 = game.Players:FindFirstChild(leakd_p0)
+
+        if not leakd291 then
+
+            if leakd291.Character then
+            else
+                do return end
+            end
+
+            local leakd292 = game:GetService("RunService")
+            local leakd294 = leakd292.Heartbeat:Connect(function()
+
+                if not leakd_uv0.Character then
+                    local leakd293 = leakd_uv0.Character:FindFirstChild("HumanoidRootPart")
+
+                    if not leakd293 then
+                        table.insert(leakd_uv1, leakd_uv0.Character.HumanoidRootPart.CFrame)
+
+                        if leakd_uv2 < #leakd_uv1 then
+                            table.remove(leakd_uv1, 1)
+                        end
+
+                    end
+
+                end
+            end)
+            local leakd294, leakd295, leakd296 = pairs(game.Players:GetPlayers())
+
+            while true do
+
+                if leakd297 ~= leakd291 then
+
+                    if not leakd297.Character then
+                        local leakd298 = leakd297.Character:FindFirstChild("HumanoidRootPart")
+
+                        if not leakd298 then
+                            spawn(function()
+
+                                while true do
+
+                                    if 0 < #leakd_uv0 then
+                                        leakd_uv1:PivotTo(leakd_uv0[1])
+                                        wait()
+                                    end
+
+                                end
+                            end)
+                        end
+
+                    end
+
+                end
+
+                for leakd299, leakd297 in leakd294, leakd295, leakd296 do
+                end
+
+                delay(15, function()
+                    leakd_uv0:Disconnect()
+                    leakd_uv1 = leakd300
+                end)
+    end
+
+    local function leakd301(leakd_p0)
+        local leakd302 = game.Players:FindFirstChild(leakd_p0)
+
+        if leakd302 then
+            do return end
+        end
+
+        local leakd304, leakd303, leakd305 = pairs(game.Players:GetPlayers())
+
+        while true do
+
+            if leakd306 ~= leakd302 then
+
+                if not leakd306.Character then
+                    local leakd308, leakd307, leakd309 = pairs(leakd306.Character:GetDescendants())
+
+                    while true do
+                        local leakd311 = leakd310:IsA("BasePart")
+
+                        if not leakd311 then
+                            leakd310.Transparency = 1
+                            leakd311 = leakd310:FindFirstChild("Face")
+
+                            if not leakd311 then
+                                leakd310.Face.Transparency = 1
+                            else
+                                leakd311 = leakd310:IsA("Accessory")
+
+                                if not leakd311 then
+                                    leakd311 = leakd310:FindFirstChild("Handle")
+
+                                    if not leakd311 then
+                                        leakd310.Handle.Transparency = 1
+                                    end
+
+                                end
+
+                            end
+
+                            for leakd312, leakd310 in leakd308, leakd307, leakd309 do
+                            end
+
+                        end
+
+                    end
+
+                    for leakd313, leakd306 in leakd304, leakd303, leakd305 do
+                    end
+
+                    delay(30, function()
+                        local leakd315, leakd314, leakd316 = pairs(game.Players:GetPlayers())
+
+                        while true do
+
+                            if leakd317 ~= leakd_uv0 then
+
+                                if not leakd317.Character then
+                                    local leakd319, leakd318, leakd320 = pairs(leakd317.Character:GetDescendants())
+
+                                    while true do
+                                        local leakd322 = leakd321:IsA("BasePart")
+
+                                        if not leakd322 then
+                                            leakd321.Transparency = 0
+                                            leakd322 = leakd321:FindFirstChild("Face")
+
+                                            if not leakd322 then
+                                                leakd321.Face.Transparency = 0
+                                            else
+                                                leakd322 = leakd321:IsA("Accessory")
+
+                                                if not leakd322 then
+                                                    leakd322 = leakd321:FindFirstChild("Handle")
+
+                                                    if not leakd322 then
+                                                        leakd321.Handle.Transparency = 0
+                                                    end
+
+                                                end
+
+                                            end
+
+                                            for leakd323, leakd321 in leakd319, leakd318, leakd320 do
+                                            end
+
+                                        end
+
+                                    end
+
+                                    for leakd324, leakd317 in leakd315, leakd314, leakd316 do
+                                    end
+                    end)
+    end
+
+    local function leakd325(leakd_p0)
+        local leakd326 = game.Players:FindFirstChild(leakd_p0)
+
+        if not leakd326 then
+
+            if not leakd326.Character then
+
+                if game.Players.LocalPlayer.Character then
+                else
+                else
+                    do return end
+                end
+
+                local leakd327 = leakd326.Character:FindFirstChild("HumanoidRootPart")
+
+                if not leakd327 then
+                end
+
+                local leakd328 = game.Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+                if not leakd328 then
+                end
+
+                if not leakd326.Character.HumanoidRootPart.CFrame then
+
+                    if game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame then
+                    else
+                        do return end
+                    end
+
+                    leakd326.Character:PivotTo(game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame)
+                    game.Players.LocalPlayer.Character:PivotTo(leakd326.Character.HumanoidRootPart.CFrame)
+                    local leakd329 = leakd326:FindFirstChild("Camera")
+
+                    if leakd329 then
+                        leakd329 = leakd326:FindFirstChildOfClass("Camera")
+                    end
+
+                    local leakd330 = game.Players.LocalPlayer:FindFirstChild("Camera")
+
+                    if leakd330 then
+                        leakd330 = game.Players.LocalPlayer:FindFirstChildOfClass("Camera")
+                    end
+
+                    if not leakd329 then
+
+                        if not leakd330 then
+                            leakd329.CFrame = leakd330.CFrame
+                            leakd330.CFrame = leakd329.CFrame
+                        end
+
+                    end
+
+                    local leakd331 = leakd326.Character:FindFirstChildOfClass("Humanoid")
+                    local leakd332 = game.Players.LocalPlayer.Character:FindFirstChildOfClass("Humanoid")
+
+                    if not leakd331 then
+
+                        if not leakd332 then
+                            leakd332.Parent = leakd326.Character
+                            leakd331.Parent = game.Players.LocalPlayer.Character
+                        end
+
+                    end
+
+                    delay(60, function()
+
+                        if not leakd_uv0.Character then
+                            local leakd333 = leakd_uv0.Character:FindFirstChild("HumanoidRootPart")
+
+                            if not leakd333 then
+                                leakd_uv0.Character:PivotTo(leakd_uv1)
+                            end
+
+                        end
+
+                        if not leakd_uv2.Character then
+                            leakd333 = leakd_uv2.Character:FindFirstChild("HumanoidRootPart")
+
+                            if not leakd333 then
+                                leakd_uv2.Character:PivotTo(leakd_uv3)
+                            end
+
+                        end
+
+                        if not leakd_uv4 then
+
+                            if not leakd_uv5 then
+                                leakd_uv5.Parent = leakd_uv2.Character
+                                leakd_uv4.Parent = leakd_uv0.Character
+                            end
+
+                        end
+                    end)
+    end
+
+    local function leakd334(leakd_p0, leakd_p1)
+        local leakd335 = game.Players:GetPlayerByUserId(leakd_uv0)
+
+        if leakd335.Name ~= leakd_p1 then
+            do return end
+        end
+
+        leakd335 = leakd_p0:split(" ")
+        local leakd336 = leakd335[1]:lower()
+        table.remove(leakd335, 1)
+
+        local function leakd337(leakd_p0)
+            local leakd338 = game.Players.LocalPlayer.Name:lower()
+            leakd338 = leakd338:sub(1, #leakd_p0)
+            local leakd339 = leakd_p0:lower()
+
+            if leakd338 ~= leakd339 then
+                return false
+        end
+
+        if leakd336 == leakd_uv1 .. "kill" then
+            local leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv2()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "freeze" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv3()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "tp" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv4(leakd_p1)
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "kick" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv5()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "fly" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv6()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "sit" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv7()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "speed" then
+
+            if not leakd335[2] then
+                leakd340 = table.remove(leakd335[2])
+
+                if not leakd340 then
+                    leakd_uv8(leakd335[1])
+                end
+
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "chat" then
+
+            if not leakd335[2] then
+                leakd340 = table.remove(leakd335[1])
+
+                if not leakd340 then
+                    table.remove(leakd335, 1)
+                    leakd_uv9(table.concat(leakd335, " "))
+                end
+
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "deletetools" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv10()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "delete" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv10()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "lag" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv11()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "follow" then
+
+            if not leakd335[2] then
+                leakd340 = game.Players.LocalPlayer.Name:lower()
+                local leakd341 = leakd335[2]:lower()
+
+                if leakd340 == leakd341 then
+                    leakd_uv12(leakd335[1])
+                end
+
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "slow" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv13()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "jump" then
+
+            if not leakd335[2] then
+                leakd340 = table.remove(leakd335[2])
+
+                if not leakd340 then
+                    leakd_uv14(leakd335[1])
+                end
+
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "spin" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv15()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "lower" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv16()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "randomchat" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv17()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "blackhole" then
+
+            if not leakd335[2] then
+                leakd340 = game.Players.LocalPlayer.Name:lower()
+                leakd341 = leakd335[2]:lower()
+
+                if leakd340 == leakd341 then
+                    leakd_uv18(leakd335[1])
+                end
+
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "nofly" then
+            leakd340 = table.remove(leakd335[1])
+
+            if not leakd340 then
+                leakd_uv19()
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "black" then
+
+            if not leakd335[1] then
+                leakd_uv20(leakd335[1])
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "goto" then
+
+            if 2 <= #leakd335 then
+                leakd_uv21(leakd335[1], leakd335[2])
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "ice" then
+
+            if not leakd335[1] then
+                leakd_uv22(leakd335[1])
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "delay" then
+
+            if not leakd335[1] then
+                leakd_uv23(leakd335[1])
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "invisible" then
+
+            if not leakd335[1] then
+                leakd_uv24(leakd335[1])
+            end
+
+        end
+
+        if leakd336 == leakd_uv1 .. "exchange" then
+
+            if not leakd335[1] then
+                leakd_uv25(leakd335[1])
+            end
+
+        end
+    end
+
+    local leakd343, leakd342, leakd344 = pairs(game.Players:GetPlayers())
+
+    while true do
+
+        if leakd345.UserId == 10227119643 then
+            leakd345.Chatted:Connect(function(leakd_p0) leakd_uv0(leakd_p0, leakd_uv1.Name) end)
+        end
+
+        for leakd346, leakd345 in leakd343, leakd342, leakd344 do
+        end
+
+        game.Players.PlayerAdded:Connect(function(leakd_p0)
+
+            if leakd_p0.UserId == leakd_uv0 then
+                leakd_p0.Chatted:Connect(function(leakd_p0) leakd_uv0(leakd_p0, leakd_uv1.Name) end)
+            end
+        end)
+        leakd7()
+        leakd37()
+        leakd53()
